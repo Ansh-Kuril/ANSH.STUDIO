@@ -1,19 +1,19 @@
 import { Navbar } from "@/components/navbar";
 import { Hero } from "@/components/hero";
 import { WorkGrid } from "@/components/work-grid";
-import { Services } from "@/components/services";
+import { WritingSamples } from "@/components/writing-samples";
 import { About } from "@/components/about";
 import { Contact } from "@/components/contact";
 import { Footer } from "@/components/footer";
 
 export function Home() {
   return (
-    <div className="noise-bg">
+    <div>
       <Navbar />
       <main>
         <Hero />
         <WorkGrid />
-        <Services />
+        <WritingSamples />
         <About />
         <Contact />
       </main>

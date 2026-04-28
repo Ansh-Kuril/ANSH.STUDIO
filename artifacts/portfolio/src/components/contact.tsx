@@ -1,51 +1,49 @@
 import { motion } from "framer-motion";
-import { MessageCircle, Mail, Instagram, ArrowUpRight } from "lucide-react";
+import { MessageCircle, Instagram } from "lucide-react";
 
 export function Contact() {
   return (
-    <section id="contact" className="py-32 bg-card relative border-t border-border">
+    <section
+      id="contact"
+      className="py-24 md:py-32 bg-card border-t border-border"
+    >
       <div className="container mx-auto px-6">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="max-w-4xl mx-auto text-center"
+          viewport={{ once: true, margin: "-80px" }}
+          transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+          className="max-w-2xl mx-auto text-center"
         >
-          <h2 className="text-4xl md:text-7xl font-serif italic font-light mb-8">
-            Ready to roll?
+          <span className="text-xs uppercase tracking-widest text-primary mb-4 block">
+            Contact
+          </span>
+          <h2 className="text-3xl md:text-5xl font-semibold tracking-tight mb-5">
+            Let's Connect
           </h2>
-          <p className="text-xl text-muted-foreground font-light mb-16 max-w-2xl mx-auto">
-            I take on a limited number of projects per quarter to ensure every frame gets the attention it deserves. Let's discuss your next move.
+          <p className="text-base md:text-lg text-muted-foreground font-light mb-10 max-w-md mx-auto">
+            Got a project in mind? Send a message — I usually reply within a few hours.
           </p>
 
-          <div className="flex flex-col md:flex-row items-center justify-center gap-6">
+          <div className="flex flex-col items-center gap-3 max-w-sm mx-auto">
             <a
-              href="https://wa.me/"
+              href="https://wa.me/917039269881"
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center justify-center gap-3 w-full md:w-auto px-8 py-4 bg-primary text-primary-foreground rounded-full text-lg font-medium hover:bg-primary/90 transition-all duration-300"
+              className="group flex items-center justify-center gap-3 w-full px-6 py-4 bg-primary text-primary-foreground rounded-full text-base font-medium hover:bg-primary/90 transition-colors duration-300"
             >
               <MessageCircle className="w-5 h-5" />
               Chat on WhatsApp
             </a>
-            
+
             <a
-              href="mailto:hello@example.com"
-              className="group flex items-center justify-center gap-2 w-full md:w-auto px-8 py-4 bg-background text-foreground border border-border rounded-full text-lg font-medium hover:border-primary/50 transition-all duration-300"
-            >
-              <Mail className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
-              Email Me
-            </a>
-            
-            <a
-              href="https://instagram.com/"
+              href="https://www.instagram.com/anshhh.kuril"
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center justify-center w-full md:w-auto p-4 bg-background text-foreground border border-border rounded-full hover:border-primary/50 transition-all duration-300"
-              aria-label="Instagram"
+              className="group flex items-center justify-center gap-3 w-full px-6 py-4 bg-background text-foreground border border-border rounded-full text-base font-medium hover:border-primary/50 transition-colors duration-300"
             >
-              <Instagram className="w-6 h-6 text-muted-foreground group-hover:text-primary transition-colors" />
+              <Instagram className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
+              Instagram
             </a>
           </div>
         </motion.div>

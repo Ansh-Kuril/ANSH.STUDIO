@@ -1,40 +1,40 @@
-import { useState, useEffect } from "react";
-import { Link } from "wouter";
+import { useState } from "react";
 import { motion, useScroll, useMotionValueEvent } from "framer-motion";
+
+const links = [
+  { name: "Work", href: "#work" },
+  { name: "About", href: "#about" },
+  { name: "Contact", href: "#contact" },
+];
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const { scrollY } = useScroll();
 
   useMotionValueEvent(scrollY, "change", (latest) => {
-    if (latest > 50) {
-      setScrolled(true);
-    } else {
-      setScrolled(false);
-    }
+    setScrolled(latest > 50);
   });
-
-  const links = [
-    { name: "Work", href: "#work" },
-    { name: "Services", href: "#services" },
-    { name: "About", href: "#about" },
-  ];
 
   return (
     <motion.header
-      className={`fixed top-0 left-0 right-0 z-40 transition-colors duration-500 ${
-        scrolled ? "bg-background/80 backdrop-blur-md border-b border-border" : "bg-transparent"
+      className={`fixed top-0 left-0 right-0 z-40 transition-colors duration-300 ${
+        scrolled
+          ? "bg-background/80 backdrop-blur-md border-b border-border"
+          : "bg-transparent"
       }`}
-      initial={{ y: -100 }}
+      initial={{ y: -60 }}
       animate={{ y: 0 }}
-      transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+      transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
     >
-      <div className="container mx-auto px-6 h-20 flex items-center justify-between">
-        <Link href="/" className="font-serif italic text-xl tracking-wide text-foreground">
-          S<span className="text-primary">.</span>
-        </Link>
+      <div className="container mx-auto px-6 h-16 flex items-center justify-between">
+        <a
+          href="#home"
+          className="font-semibold tracking-tight text-foreground text-base"
+        >
+          Ansh<span className="text-primary">.</span>
+        </a>
 
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="flex items-center gap-6 sm:gap-8">
           {links.map((link) => (
             <a
               key={link.name}
@@ -44,12 +44,6 @@ export function Navbar() {
               {link.name}
             </a>
           ))}
-          <a
-            href="#contact"
-            className="text-sm font-medium px-4 py-2 bg-primary/10 text-primary border border-primary/20 rounded-full hover:bg-primary hover:text-primary-foreground transition-all duration-300"
-          >
-            Contact
-          </a>
         </nav>
       </div>
     </motion.header>
