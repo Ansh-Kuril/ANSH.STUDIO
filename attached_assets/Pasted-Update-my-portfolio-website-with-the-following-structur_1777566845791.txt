@@ -1,0 +1,69 @@
+Update my portfolio website with the following structured integrations and UX improvements:
+
+1. THUMBNAIL SECTION:
+- Add a button labeled: "View Thumbnail Work"
+- On click, open the Google Drive folder in a new tab:
+  https://drive.google.com/drive/folders/1tAxTBwNTk66qseNwzyAWQ15OVGHpZUB-?usp=sharing
+- Add a short subtitle below button:
+  "Explore high-converting YouTube thumbnails"
+
+--------------------------------------------------
+
+2. SHORT FORM CONTENT SECTION:
+- Add a button labeled: "View Short Form Content"
+- On click, DO NOT directly redirect.
+- Instead, show a modern popup modal with 2 options:
+
+  Option 1:
+  Title: "Watch on YouTube"
+  Description: "See real published Shorts performance"
+  Button → लिंक:
+  https://www.youtube.com/@TheOctoberCouple2010/shorts
+
+  Option 2:
+  Title: "View Raw Work (Drive)"
+  Description: "Browse edited samples & variations"
+  Button → लिंक:
+  https://drive.google.com/drive/folders/1aZ0k9F_kiMvIiHjscSD3S23pGRF8YTkP?usp=sharing
+
+- Make modal clean, centered, slightly dark background overlay
+- Add smooth animation (fade/scale)
+
+--------------------------------------------------
+
+3. CONTENT WRITING SAMPLES SECTION:
+- Add a new card similar to existing "Ansh" and "Murlika"
+- Title: "Ahaan Baba Page"
+- Platform: Instagram
+- Button: "View Content"
+- Link:
+  https://www.instagram.com/ahaan_baba_?igsh=bmVyaTl2d2hrdG5k
+
+--------------------------------------------------
+
+4. LONG FORM CONTENT SECTION:
+- Add a button labeled: "View Long Form Edits"
+- On click, open:
+  https://www.youtube.com/@TheOctoberCouple2010/videos
+- Subtitle:
+  "Full-length edited videos with storytelling & retention focus"
+
+--------------------------------------------------
+
+5. UX IMPROVEMENTS:
+- All external links should open in a new tab
+- Add hover effects on buttons (scale + subtle glow)
+- Maintain premium, minimal design (black/white + accent color)
+- Use consistent button style across all sections
+
+--------------------------------------------------
+
+6. OPTIONAL (if possible):
+- Add small icons:
+  - YouTube icon for YouTube links
+  - Drive icon for Google Drive
+  - Instagram icon for content writing section
+
+Goal:
+Make navigation intuitive, premium, and conversion-focused.
+Avoid clutter. Keep it clean and professional.
