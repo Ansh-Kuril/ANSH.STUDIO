@@ -26,6 +26,7 @@ type WorkItem = {
   cta: string;
   href?: string;
   image: string;
+  video: string;
   colSpan: string;
   platform: Platform;
   external?: boolean;
@@ -41,6 +42,7 @@ const workItems: WorkItem[] = [
     cta: "View Thumbnail Work",
     href: "https://drive.google.com/drive/folders/1tAxTBwNTk66qseNwzyAWQ15OVGHpZUB-?usp=sharing",
     image: "/images/work-thumbnails.png",
+    video: "/videos/work-thumbnails.mp4",
     colSpan: "md:col-span-2",
     platform: "drive",
     external: true,
@@ -52,6 +54,7 @@ const workItems: WorkItem[] = [
     cta: "View Long Form Edits",
     href: "https://www.youtube.com/@TheOctoberCouple2010/videos",
     image: "/images/work-longform.png",
+    video: "/videos/work-longform.mp4",
     colSpan: "md:col-span-1",
     platform: "youtube",
     external: true,
@@ -62,6 +65,7 @@ const workItems: WorkItem[] = [
     subtitle: "Hook-driven shorts engineered for retention",
     cta: "View Short Form Content",
     image: "/images/work-shortform.png",
+    video: "/videos/work-shortform.mp4",
     colSpan: "md:col-span-1",
     platform: "youtube",
     modal: true,
@@ -73,6 +77,7 @@ const workItems: WorkItem[] = [
     cta: "Visit Client Channel",
     href: "https://www.youtube.com/@TheOctoberCouple2010",
     image: "/images/work-social.png",
+    video: "/videos/work-social.mp4",
     colSpan: "md:col-span-2",
     platform: "youtube",
     external: true,
@@ -84,6 +89,7 @@ const workItems: WorkItem[] = [
     cta: "View Writing Samples",
     href: "#writing-samples",
     image: "/images/work-script.png",
+    video: "/videos/work-script.mp4",
     colSpan: "md:col-span-2",
     platform: "internal",
     internal: true,
@@ -95,6 +101,7 @@ const workItems: WorkItem[] = [
     cta: "Request Samples",
     href: "https://wa.me/917039269881?text=Hey%20I%20need%20video%20shoot%20samples",
     image: "/images/work-longform.png",
+    video: "/videos/work-shoot.mp4",
     colSpan: "md:col-span-1",
     platform: "whatsapp",
     external: true,
@@ -145,14 +152,21 @@ export function WorkGrid() {
 
             const inner = (
               <>
-                <img
-                  src={work.image}
-                  alt={work.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                <video
+                  src={work.video}
+                  poster={work.image}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="metadata"
+                  aria-hidden="true"
+                  className="absolute inset-0 w-full h-full object-cover transition-all duration-500 group-hover:scale-[1.05] group-hover:brightness-110"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/60 to-background/10" />
+                <div className="absolute inset-0 bg-black/55" />
+                <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/40 to-transparent" />
 
-                <div className="absolute inset-0 p-6 md:p-7 flex flex-col justify-end gap-3">
+                <div className="absolute inset-0 p-6 md:p-7 flex flex-col justify-end gap-3 z-10">
                   <div>
                     <span className="text-xs uppercase tracking-widest text-primary mb-1.5 block">
                       {work.category}
