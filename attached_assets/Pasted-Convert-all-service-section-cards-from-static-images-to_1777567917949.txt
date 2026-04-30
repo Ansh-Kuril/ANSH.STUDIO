@@ -1,0 +1,116 @@
+Convert all service section cards from static images to video backgrounds with a premium, minimal design.
+
+--------------------------------------------------
+
+1. REPLACE ALL CARD IMAGES WITH VIDEO BACKGROUNDS:
+
+Sections to update:
+- Thumbnails
+- Long-form Video Editing
+- Short-form Content
+- Social Media Management
+- Script Writing
+- Video Shooting
+
+For each card:
+- Replace <img> with <video> element
+
+--------------------------------------------------
+
+2. VIDEO SETTINGS (CRITICAL):
+
+Each video must:
+- autoplay
+- muted
+- loop
+- playsInline
+
+Example:
+<video autoplay muted loop playsinline>
+  <source src="your-video.mp4" type="video/mp4">
+</video>
+
+--------------------------------------------------
+
+3. VIDEO STYLE GUIDELINES:
+
+Use relevant videos per section:
+
+- Thumbnails → motion graphics / UI / design animation
+- Long-form Editing → editing timeline / color grading clips
+- Short-form → phone scrolling / reels / vertical content
+- Social Media → app UI / content grid animation
+- Script Writing → typing / laptop / cinematic writing scene
+- Video Shooting → behind-the-scenes camera shoot (IMPORTANT)
+
+All videos should be:
+- Dark-themed
+- Cinematic
+- Slow motion or smooth (no fast cuts)
+- 5–10 seconds max loop
+
+--------------------------------------------------
+
+4. ADD DARK OVERLAY (MANDATORY):
+
+To maintain readability:
+
+- Add overlay div above video:
+  background: rgba(0, 0, 0, 0.5–0.65)
+
+Example:
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+
+--------------------------------------------------
+
+5. TEXT & BUTTON LAYER:
+
+- Keep text and buttons ABOVE video (z-index)
+- Ensure high contrast (white text, accent buttons)
+- Maintain current layout
+
+--------------------------------------------------
+
+6. HOVER INTERACTION (PREMIUM FEEL):
+
+On hover:
+- Slight zoom on video (scale 1.05)
+- Increase brightness slightly
+- Smooth transition (0.3s ease)
+
+--------------------------------------------------
+
+7. PERFORMANCE OPTIMIZATION (VERY IMPORTANT):
+
+- Compress videos (under 2–3MB each)
+- Use .mp4 (H.264)
+- Optional: lazy load videos
+- Pause videos when not in viewport (if possible)
+
+--------------------------------------------------
+
+8. FALLBACK (MOBILE):
+
+- On mobile devices:
+  - Replace video with static image fallback
+  OR
+  - Disable autoplay to save data
+
+--------------------------------------------------
+
+9. OPTIONAL (HIGH-END TOUCH):
+
+- Add slight blur (backdrop-filter or CSS filter)
+- Add subtle grain/noise texture overlay
+
+--------------------------------------------------
+
+Goal:
+Create a premium, cinematic experience using motion.
+Keep it smooth, minimal, and fast-loading.
+Avoid distraction—videos should support, not dominate.
