@@ -16,7 +16,7 @@ const profiles = [
   },
   {
     handle: "@ahaan_baba_",
-    label: "Ahaan Baba Page",
+    label: "Ahaan Baba",
     cta: "View Content",
     href: "https://www.instagram.com/ahaan_baba_?igsh=bmVyaTl2d2hrdG5k",
   },
