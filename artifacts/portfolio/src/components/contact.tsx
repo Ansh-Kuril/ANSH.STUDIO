@@ -30,7 +30,7 @@ export function Contact() {
               href="https://wa.me/917039269881"
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center justify-center gap-3 w-full px-6 py-4 bg-primary text-primary-foreground rounded-full text-base font-medium hover:bg-primary/90 transition-colors duration-300"
+              className="group flex items-center justify-center gap-3 w-full px-6 py-4 bg-primary text-primary-foreground rounded-full text-base font-medium transition-all duration-300 hover:scale-[1.05] hover:shadow-[0_0_32px_-6px_hsl(var(--primary)/0.7)] hover:brightness-110 active:scale-[0.97]"
             >
               <MessageCircle className="w-5 h-5" />
               Chat on WhatsApp
@@ -40,7 +40,7 @@ export function Contact() {
               href="https://www.instagram.com/anshhh.kuril"
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center justify-center gap-3 w-full px-6 py-4 bg-background text-foreground border border-border rounded-full text-base font-medium hover:border-primary/50 transition-colors duration-300"
+              className="group flex items-center justify-center gap-3 w-full px-6 py-4 bg-background text-foreground border border-border rounded-full text-base font-medium transition-all duration-300 hover:scale-[1.05] hover:border-primary/50 active:scale-[0.97]"
             >
               <Instagram className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
               Instagram

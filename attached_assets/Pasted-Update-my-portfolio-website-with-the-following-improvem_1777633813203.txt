@@ -1,0 +1,139 @@
+Update my portfolio website with the following improvements:
+
+--------------------------------------------------
+
+1. HERO SECTION CTA (ONLY THIS BUTTON)
+
+- Locate hero section button under:
+  "Where strategy meets execution."
+
+- Replace text:
+  "Get Sample Edits" → "Start a Conversation"
+
+- Link to:
+  https://wa.me/91XXXXXXXXXX?text=Hi%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20project
+
+- Open in new tab
+
+IMPORTANT:
+- Do NOT change any other buttons across the website
+
+--------------------------------------------------
+
+2. REMOVE "WHO WE WORK WITH" SECTION
+
+- Completely delete this section (title + content)
+
+--------------------------------------------------
+
+3. REMOVE "OUR PROCESS" SECTION
+
+- Completely delete this section (title + steps)
+
+--------------------------------------------------
+
+4. ADD FLEXIBLE SERVICE SECTION
+
+Add below services:
+
+Title:
+"Flexible Services"
+
+Text:
+"Need just editing, thumbnails, or full content support?
+We adapt to your requirements — no unnecessary commitments."
+
+Style:
+- Center aligned
+- Minimal spacing
+- Consistent typography
+
+--------------------------------------------------
+
+5. DESIGN CLEANUP
+
+- Fix spacing after removing sections
+- Avoid empty gaps
+- Maintain dark premium theme
+- Ensure mobile responsiveness
+
+--------------------------------------------------
+
+6. SCROLL REVEAL ANIMATION
+
+- Add scroll-based animation using Intersection Observer
+
+Effect:
+- opacity: 0 → 1
+- translateY: 20px → 0
+- duration: 0.6–0.8s
+- ease-out
+
+- Apply to:
+  sections, cards, headings
+
+- Add stagger for cards (delay 0.1–0.2s)
+
+--------------------------------------------------
+
+7. CARD & BUTTON MICRO-INTERACTIONS
+
+A. Cards:
+- On hover:
+  translateY(-5px)
+  scale(1.02)
+  smooth transition (0.3s ease)
+
+B. Buttons:
+- On hover:
+  scale(1.05)
+  slight brightness/glow increase
+
+- On click:
+  slight shrink (scale 0.97)
+
+--------------------------------------------------
+
+8. CURSOR GLOW EFFECT (DESKTOP ONLY)
+
+- Add subtle radial gradient following cursor
+
+Style:
+- Low opacity (5–10%)
+- Blend with dark background
+- Smooth movement (no lag)
+
+- Disable on mobile devices
+
+--------------------------------------------------
+
+9. SMOOTH SCROLL BEHAVIOR
+
+- Enable smooth scrolling for navigation links
+
+CSS:
+scroll-behavior: smooth;
+
+--------------------------------------------------
+
+10. SUBTLE PARALLAX EFFECT
+
+- Apply very slight parallax to background elements
+
+Effect:
+- Background moves slower than content
+- Movement range: 5–10px only
+
+IMPORTANT:
+- Keep effect minimal and non-distracting
+
+--------------------------------------------------
+
+Goal:
+Create a premium, smooth, and interactive experience
+without adding clutter or gimmicks.
+
+Focus on:
+- Subtle motion
+- Clean structure
+- High-end feel

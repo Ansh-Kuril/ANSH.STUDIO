@@ -1,15 +1,22 @@
 import { MessageCircle } from "lucide-react";
+import { useRef } from "react";
+import { useScroll, useTransform, motion } from "framer-motion";
 
 const WHATSAPP_URL =
-  "https://wa.me/917039269881?text=Hi%20I%20saw%20your%20portfolio%20and%20want%20to%20see%20sample%20work";
+  "https://wa.me/917039269881?text=Hi%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20project";
 
 export function Hero() {
+  const ref = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
+  const bgY = useTransform(scrollYProgress, [0, 1], ["0%", "8%"]);
+
   return (
     <section
+      ref={ref}
       id="home"
       className="hero-section relative min-h-[100dvh] flex items-center justify-center px-6 pt-24 pb-16 overflow-hidden"
     >
-      <div className="hero-bg" aria-hidden="true" />
+      <motion.div className="hero-bg" aria-hidden="true" style={{ y: bgY }} />
       <div className="hero-grain" aria-hidden="true" />
 
       <div className="hero-float relative z-10 max-w-3xl text-center flex flex-col items-center gap-8">
@@ -25,10 +32,10 @@ export function Hero() {
             href={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="cta-btn inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-primary text-primary-foreground text-base font-semibold shadow-[0_0_32px_-6px_hsl(var(--primary)/0.6)] transition-all duration-300 hover:scale-[1.05] hover:shadow-[0_0_48px_-6px_hsl(var(--primary)/0.85)] hover:brightness-110 active:scale-[0.97]"
+            className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-primary text-primary-foreground text-base font-semibold shadow-[0_0_32px_-6px_hsl(var(--primary)/0.6)] transition-all duration-300 hover:scale-[1.05] hover:shadow-[0_0_48px_-6px_hsl(var(--primary)/0.85)] hover:brightness-110 active:scale-[0.97]"
           >
             <MessageCircle className="w-5 h-5" />
-            Get Sample Edits
+            Start a Conversation
           </a>
         </div>
       </div>
