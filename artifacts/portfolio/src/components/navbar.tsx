@@ -29,9 +29,23 @@ export function Navbar() {
       <div className="container mx-auto px-6 h-16 flex items-center justify-between">
         <a
           href="#home"
-          className="font-semibold tracking-tight text-foreground text-base"
+          className="group flex flex-col leading-none transition-opacity duration-300 hover:opacity-70"
+          onClick={(e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }}
         >
-          Ansh<span className="text-primary">.</span>
+          <motion.span
+            className="font-semibold text-foreground text-base tracking-[0.22em] uppercase"
+            initial={{ letterSpacing: "0.38em" }}
+            animate={{ letterSpacing: "0.22em" }}
+            transition={{ duration: 0.55, ease: "easeOut", delay: 0.65 }}
+          >
+            ANSH
+          </motion.span>
+          <span className="text-[10px] font-light text-muted-foreground tracking-[0.12em] mt-0.5 hidden sm:block">
+            Built into your growth.
+          </span>
         </a>
 
         <nav className="flex items-center gap-6 sm:gap-8">
