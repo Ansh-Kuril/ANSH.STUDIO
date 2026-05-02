@@ -24,7 +24,7 @@ export function Navbar() {
       }`}
       initial={{ y: -60 }}
       animate={{ y: 0 }}
-      transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+      transition={{ duration: 0.6, ease: "easeOut" }}
     >
       <div className="container mx-auto px-6 h-16 flex items-center justify-between">
         <a

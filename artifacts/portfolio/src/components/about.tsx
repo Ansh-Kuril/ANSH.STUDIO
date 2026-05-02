@@ -11,7 +11,7 @@ export function About() {
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 0.7, ease: "easeOut" }}
           className="max-w-3xl mx-auto text-center"
         >
           <span className="text-xs uppercase tracking-widest text-primary mb-4 block">
