@@ -1,8 +1,8 @@
 import { Navbar } from "@/components/navbar";
 import { Hero } from "@/components/hero";
+import { CreativeWorkflow } from "@/components/creative-workflow";
 import { WorkGrid } from "@/components/work-grid";
 import { FlexibleServices } from "@/components/flexible-services";
-import { CreativeWorkflow } from "@/components/creative-workflow";
 import { WritingSamples } from "@/components/writing-samples";
 import { About } from "@/components/about";
 import { Contact } from "@/components/contact";
@@ -16,11 +16,11 @@ export function Home() {
       <Navbar />
       <main>
         <Hero />
+        <CreativeWorkflow />
         <WorkGrid />
         <FlexibleServices />
         <WritingSamples />
         <About />
-        <CreativeWorkflow />
         <Contact />
       </main>
       <Footer />
