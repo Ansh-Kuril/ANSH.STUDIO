@@ -18,23 +18,23 @@ export function About() {
             About
           </span>
           <h2 className="text-3xl md:text-4xl font-semibold tracking-tight mb-8">
-            A personal brand, not an agency.
+            A creative studio, built for growth.
           </h2>
 
           <div className="space-y-5 text-base md:text-lg text-muted-foreground font-light leading-relaxed">
             <p>
-              I'm a freelance social media strategist and video editor. I work
-              directly with creators and brands — no account managers, no
-              hand-offs. Just one person who cares about your work.
+              We're a boutique creative studio working directly with creators
+              and brands — no unnecessary layers, no hand-offs. Just a focused
+              team that treats your growth like our own.
             </p>
             <p>
-              My focus is simple: video editing, social media strategy, content
-              writing, and growth. I help you turn raw ideas into content that
-              actually gets watched, shared, and remembered.
+              Our work spans video editing, social media strategy, content
+              writing, and channel growth. We help you turn raw ideas into
+              content that actually gets watched, shared, and remembered.
             </p>
             <p>
-              If you're looking for someone who treats your channel like their
-              own, you're in the right place.
+              If you're looking for a studio that's as invested in your results
+              as you are, you're in the right place.
             </p>
           </div>
         </motion.div>

@@ -24,7 +24,7 @@ export function Hero() {
           Where strategy meets execution.
         </h1>
         <p className="hero-subtext text-base sm:text-lg md:text-xl text-muted-foreground font-light max-w-2xl leading-relaxed">
-          I help brands and creators grow through high-performing content, video editing, and social media strategy.
+          We help brands and creators grow through high-performing content, video editing, and social media strategy.
         </p>
 
         <div className="hero-cta opacity-0 animate-[heroFadeUp_1.1s_cubic-bezier(0.16,1,0.3,1)_1s_forwards]">

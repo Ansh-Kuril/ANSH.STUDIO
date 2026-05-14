@@ -20,7 +20,7 @@ export function FlexibleServices() {
           <p className="text-base md:text-lg text-muted-foreground font-light leading-relaxed">
             Need just editing, thumbnails, or full content support?
             <br className="hidden sm:block" />
-            We adapt to your requirements — no unnecessary commitments.
+            Our studio adapts to your requirements — no unnecessary commitments.
           </p>
         </motion.div>
       </div>

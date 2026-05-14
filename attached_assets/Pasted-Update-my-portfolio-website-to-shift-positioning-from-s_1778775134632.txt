@@ -1,0 +1,122 @@
+Update my portfolio website to shift positioning from solo freelancer to a premium creative studio.
+
+--------------------------------------------------
+
+1. LANGUAGE & BRAND POSITIONING UPDATE
+
+Across the entire website:
+
+Replace freelancer-style wording with studio/agency language.
+
+Examples:
+- "I" → "We"
+- "My" → "Our"
+
+Examples:
+- "I help creators grow" → "We help creators grow"
+- "My services" → "Our services"
+- "I create content" → "We build content systems"
+
+Tone should feel:
+- Professional
+- Premium
+- Collaborative
+- Agency-like
+
+Avoid:
+- Overly corporate wording
+- Fake large-agency language
+
+Keep it modern and natural.
+
+--------------------------------------------------
+
+2. ADD NEW SECTION:
+"Creative Workflow"
+
+Place this section below services or above footer.
+
+--------------------------------------------------
+
+SECTION TITLE:
+"Creative Workflow"
+
+SUBTEXT:
+"Professional tools powering our editing and content systems."
+
+--------------------------------------------------
+
+DISPLAY TOOL CARDS / ICONS FOR:
+
+VIDEO EDITING:
+- Adobe Premiere Pro
+- Adobe After Effects
+- CapCut Pro
+
+STRATEGY & WORKFLOW:
+- Notion
+- Google Drive
+
+--------------------------------------------------
+
+3. TOOL CARD DESIGN
+
+Create modern premium cards with:
+
+- Dark glassmorphism or minimal dark design
+- Soft border
+- Slight hover lift
+- Glow on hover
+- Tool logo/icon centered
+- Tool name below icon
+
+Grid layout:
+- Desktop → 3–5 columns
+- Mobile → responsive stacked layout
+
+--------------------------------------------------
+
+4. MICRO-INTERACTIONS
+
+Tool cards hover effect:
+- translateY(-5px)
+- scale(1.03)
+- smooth transition (0.3s ease)
+
+Optional:
+- subtle animated gradient border
+OR
+- soft glow pulse
+
+Keep interactions minimal and premium.
+
+--------------------------------------------------
+
+5. ADD SUBTLE PRODUCTION NETWORK MESSAGE
+
+Add a small premium text block near footer or below workflow section:
+
+"Supported by a trusted creative network for scalable production and execution."
+
+Style:
+- Small text
+- Low opacity
+- Elegant spacing
+- Non-intrusive
+
+--------------------------------------------------
+
+6. MAINTAIN CONSISTENT DESIGN
+
+- Keep dark cinematic theme
+- Match existing typography
+- Preserve clean spacing
+- Ensure mobile responsiveness
+- Avoid clutter or flashy visuals
+
+--------------------------------------------------
+
+GOAL:
+Make the website feel like a modern creative studio
+with professional workflows and collaborative execution,
+not just a solo freelancer portfolio.
