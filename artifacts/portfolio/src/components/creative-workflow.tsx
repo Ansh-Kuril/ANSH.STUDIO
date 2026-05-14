@@ -59,8 +59,8 @@ export function CreativeWorkflow() {
           <h2 className="text-3xl md:text-4xl font-semibold tracking-tight mb-3">
             Creative Workflow
           </h2>
-          <p className="text-muted-foreground font-light max-w-md mx-auto">
-            Professional tools powering our editing and content systems.
+          <p className="text-muted-foreground font-light max-w-lg mx-auto">
+            Professional workflows combining creative direction with modern AI-assisted systems.
           </p>
         </motion.div>
 
@@ -69,13 +69,13 @@ export function CreativeWorkflow() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
-          className="flex flex-wrap justify-center gap-4 md:gap-5 max-w-3xl mx-auto"
+          className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-5 max-w-4xl mx-auto"
         >
           {tools.map((tool) => (
             <motion.div
               key={tool.name}
               variants={card}
-              className="group flex flex-col items-center gap-3 w-[136px] md:w-[152px] p-5 md:p-6 rounded-xl border border-border bg-card/60 backdrop-blur-sm transition-all duration-300 hover:-translate-y-[5px] hover:scale-[1.03] hover:border-primary/40 hover:shadow-[0_8px_32px_-8px_hsl(var(--primary)/0.28)] cursor-default"
+              className="group flex flex-col items-center gap-3 p-5 md:p-6 rounded-xl border border-border bg-card/60 backdrop-blur-sm transition-all duration-300 hover:-translate-y-[5px] hover:scale-[1.03] hover:border-primary/40 hover:shadow-[0_8px_32px_-8px_hsl(var(--primary)/0.28)] cursor-default"
             >
               <div className="w-12 h-12 flex items-center justify-center rounded-lg bg-white/5 border border-white/8 transition-all duration-300 group-hover:bg-white/8 group-hover:scale-110">
                 <ToolVisual display={tool.display} />
