@@ -14,12 +14,6 @@ const profiles = [
     cta: "View Content",
     href: "https://www.instagram.com/murlikaaa",
   },
-  {
-    handle: "@ahaan_baba_",
-    label: "Ahaan Baba",
-    cta: "View Content",
-    href: "https://www.instagram.com/ahaan_baba_?igsh=bmVyaTl2d2hrdG5k",
-  },
 ];
 
 const container: Variants = {
@@ -57,7 +51,7 @@ export function WritingSamples() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5 max-w-5xl mx-auto"
+          className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-5 max-w-2xl mx-auto"
         >
           {profiles.map((p) => (
             <motion.a

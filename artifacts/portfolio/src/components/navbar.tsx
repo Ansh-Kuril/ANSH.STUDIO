@@ -36,14 +36,14 @@ export function Navbar() {
           }}
         >
           <motion.span
-            className="font-semibold text-foreground text-base tracking-[0.22em] uppercase"
-            initial={{ letterSpacing: "0.38em" }}
-            animate={{ letterSpacing: "0.22em" }}
+            className="font-semibold text-foreground text-sm tracking-[0.28em] uppercase"
+            initial={{ letterSpacing: "0.44em" }}
+            animate={{ letterSpacing: "0.28em" }}
             transition={{ duration: 0.55, ease: "easeOut", delay: 0.65 }}
           >
-            ANSH
+            ANSH<span className="text-primary mx-[0.12em]">·</span>STUDIO
           </motion.span>
-          <span className="text-[10px] font-light text-muted-foreground tracking-[0.12em] mt-0.5 hidden sm:block">
+          <span className="text-[9px] font-light text-muted-foreground tracking-[0.14em] mt-0.5 hidden sm:block">
             Built into your growth.
           </span>
         </a>

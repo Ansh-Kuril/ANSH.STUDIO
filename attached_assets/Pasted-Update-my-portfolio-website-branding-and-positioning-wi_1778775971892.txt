@@ -1,0 +1,179 @@
+Update my portfolio website branding and positioning with the following premium studio-focused changes.
+
+--------------------------------------------------
+
+1. REMOVE ALL FIRST-PERSON LANGUAGE
+
+Across the entire website:
+
+Remove ALL usage of:
+- "I"
+- "me"
+- "my"
+
+Replace with:
+- "we"
+- "our"
+- studio-focused language
+
+--------------------------------------------------
+
+2. UPDATE THIS TEXT
+
+Current text:
+"A look at what I do. Click any tile to view samples.
+Got a project in mind? Send a message — I usually reply within a few hours."
+
+Replace with:
+
+"Selected work from our creative workflow.
+Explore the tiles to view editing, strategy, and content samples.
+
+Have a project in mind?
+Let’s build something meaningful."
+
+--------------------------------------------------
+
+3. REMOVE "AHAAN BABA" INSTAGRAM SECTION
+
+- Completely remove the Ahaan Baba Instagram/content writing section
+- Remove related cards, links, and references
+- Adjust spacing so layout remains balanced
+
+--------------------------------------------------
+
+4. UPDATE BRANDING TO:
+"ANSH STUDIO"
+
+Replace all branding references:
+- "ANSH" → "ANSH STUDIO"
+
+--------------------------------------------------
+
+5. LOGO STYLE UPDATE
+
+Create a premium modern logo text style for:
+
+ANSH STUDIO
+
+Styling:
+- Wide letter spacing
+- Clean sans-serif font
+- Minimal luxury aesthetic
+- White/light typography on dark background
+
+Optional:
+- Add subtle accent dot after ANSH
+Example:
+ANSH. STUDIO
+
+--------------------------------------------------
+
+6. NAVBAR & FOOTER BRANDING
+
+Top Left Navbar:
+- Display:
+  ANSH STUDIO
+
+Footer:
+- Display:
+  ANSH STUDIO
+  "Built into your growth."
+
+Footer tagline should be:
+- smaller
+- low opacity
+- elegant spacing
+
+--------------------------------------------------
+
+7. ADD SOFTWARE LOGOS SECTION
+
+Create or upgrade the "Creative Workflow" section.
+
+Title:
+"Creative Workflow"
+
+Subtitle:
+"Professional tools powering our editing and content systems."
+
+--------------------------------------------------
+
+8. DISPLAY PREMIUM SOFTWARE LOGOS FOR:
+
+VIDEO EDITING:
+- Adobe Premiere Pro
+- Adobe After Effects
+- CapCut Pro
+
+WORKFLOW & STRATEGY:
+- Notion
+- Google Drive
+
+--------------------------------------------------
+
+9. SOFTWARE LOGO DESIGN
+
+Use:
+- monochrome / white logos
+- equal sizing
+- minimal dark cards
+- premium glassmorphism aesthetic
+
+Hover Effects:
+- subtle glow
+- slight lift
+- smooth transitions
+
+Avoid:
+- loud colors
+- oversized icons
+- cluttered layout
+
+--------------------------------------------------
+
+10. SECTION STYLING
+
+Maintain:
+- cinematic dark theme
+- balanced spacing
+- modern grid layout
+- soft gradients
+- subtle motion only
+
+Add:
+- smooth reveal animation
+- elegant hover interactions
+
+--------------------------------------------------
+
+11. PREMIUM FEEL REFINEMENT
+
+Overall website should feel like:
+- boutique creative studio
+- premium content agency
+- modern production partner
+
+NOT:
+- solo freelancer portfolio
+- template-based site
+- overly corporate agency
+
+--------------------------------------------------
+
+12. RESPONSIVENESS
+
+Ensure:
+- mobile responsiveness
+- proper spacing
+- logo scaling
+- clean alignment across devices
+
+--------------------------------------------------
+
+GOAL:
+Transform the website into a premium modern creative studio
+under the branding "ANSH STUDIO"
+with professional workflow presentation,
+clean visuals,
+and agency-style positioning.

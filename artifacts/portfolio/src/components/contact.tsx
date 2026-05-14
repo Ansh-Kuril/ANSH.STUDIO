@@ -19,10 +19,10 @@ export function Contact() {
             Contact
           </span>
           <h2 className="text-3xl md:text-5xl font-semibold tracking-tight mb-5">
-            Let's Connect
+            Let's Build Something
           </h2>
           <p className="text-base md:text-lg text-muted-foreground font-light mb-10 max-w-md mx-auto">
-            Got a project in mind? Send a message — I usually reply within a few hours.
+            Have a project in mind? Let's build something meaningful.
           </p>
 
           <div className="flex flex-col items-center gap-3 max-w-sm mx-auto">

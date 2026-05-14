@@ -1,45 +1,35 @@
 import { motion, type Variants } from "framer-motion";
 import { SiNotion, SiGoogledrive } from "react-icons/si";
 
-type ToolBadge = { kind: "badge"; text: string; color: string };
-type ToolIcon = { kind: "icon"; color: string };
+type ToolBadge = { kind: "badge"; text: string };
+type ToolSi = { kind: "notion" | "drive" };
 
 type Tool = {
   name: string;
   category: string;
-  display: ToolBadge | ToolIcon;
+  display: ToolBadge | ToolSi;
 };
 
 const tools: Tool[] = [
-  { name: "Premiere Pro",  category: "Video",      display: { kind: "badge", text: "Pr", color: "#9999FF" } },
-  { name: "After Effects", category: "Motion",     display: { kind: "badge", text: "Ae", color: "#9999FF" } },
-  { name: "CapCut Pro",    category: "Short-form", display: { kind: "badge", text: "CC", color: "#e0e0e0" } },
-  { name: "Notion",        category: "Strategy",   display: { kind: "icon",  color: "#ffffff" } },
-  { name: "Google Drive",  category: "Workflow",   display: { kind: "icon",  color: "#4285F4" } },
+  { name: "Premiere Pro",  category: "Video",      display: { kind: "badge", text: "Pr" } },
+  { name: "After Effects", category: "Motion",     display: { kind: "badge", text: "Ae" } },
+  { name: "CapCut Pro",    category: "Short-form", display: { kind: "badge", text: "CC" } },
+  { name: "Notion",        category: "Strategy",   display: { kind: "notion" } },
+  { name: "Google Drive",  category: "Workflow",   display: { kind: "drive" } },
 ];
 
-function ToolIcon({ tool }: { tool: Tool }) {
-  const { display } = tool;
-  const color = display.color;
-  const bg = `${color}12`;
-  const ring = `0 0 0 1px ${color}20`;
-
-  return (
-    <div
-      className="w-12 h-12 flex items-center justify-center rounded-lg transition-all duration-300 group-hover:scale-110"
-      style={{ background: bg, boxShadow: ring }}
-    >
-      {display.kind === "badge" ? (
-        <span className="text-sm font-bold tracking-tight" style={{ color }}>
-          {display.text}
-        </span>
-      ) : tool.name === "Notion" ? (
-        <SiNotion className="w-6 h-6" style={{ color }} />
-      ) : (
-        <SiGoogledrive className="w-6 h-6" style={{ color }} />
-      )}
-    </div>
-  );
+function ToolVisual({ display }: { display: Tool["display"] }) {
+  if (display.kind === "badge") {
+    return (
+      <span className="text-sm font-bold tracking-tight text-foreground/80">
+        {display.text}
+      </span>
+    );
+  }
+  if (display.kind === "notion") {
+    return <SiNotion className="w-6 h-6 text-foreground/70" />;
+  }
+  return <SiGoogledrive className="w-6 h-6 text-foreground/70" />;
 }
 
 const container: Variants = {
@@ -87,7 +77,9 @@ export function CreativeWorkflow() {
               variants={card}
               className="group flex flex-col items-center gap-3 w-[136px] md:w-[152px] p-5 md:p-6 rounded-xl border border-border bg-card/60 backdrop-blur-sm transition-all duration-300 hover:-translate-y-[5px] hover:scale-[1.03] hover:border-primary/40 hover:shadow-[0_8px_32px_-8px_hsl(var(--primary)/0.28)] cursor-default"
             >
-              <ToolIcon tool={tool} />
+              <div className="w-12 h-12 flex items-center justify-center rounded-lg bg-white/5 border border-white/8 transition-all duration-300 group-hover:bg-white/8 group-hover:scale-110">
+                <ToolVisual display={tool.display} />
+              </div>
               <div className="text-center">
                 <p className="text-sm font-medium text-foreground leading-tight">
                   {tool.name}

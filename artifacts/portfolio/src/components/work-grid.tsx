@@ -132,8 +132,8 @@ export function WorkGrid() {
           <h2 className="text-3xl md:text-4xl font-semibold tracking-tight mb-3">
             Selected Work
           </h2>
-          <p className="text-muted-foreground font-light max-w-md mx-auto">
-            A look at what I do. Click any tile to view samples.
+          <p className="text-muted-foreground font-light max-w-lg mx-auto">
+            Selected work from our creative workflow. Explore the tiles to view editing, strategy, and content samples.
           </p>
         </div>
 
