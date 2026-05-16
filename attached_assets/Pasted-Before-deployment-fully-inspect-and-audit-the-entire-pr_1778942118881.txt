@@ -1,0 +1,150 @@
+Before deployment, fully inspect and audit the entire project structure for Vercel compatibility.
+
+---
+
+OBJECTIVE
+
+I want this project to deploy successfully on Vercel without build errors, missing assets, broken routing, TypeScript issues, or incorrect root directories.
+
+Perform a COMPLETE deployment readiness audit.
+
+---
+
+1. ANALYZE PROJECT STRUCTURE
+
+Inspect and clearly identify:
+
+* Main project root
+* Frontend root directory
+* Whether project uses:
+
+  * React
+  * Vite
+  * Next.js
+  * Express
+  * Static HTML/CSS/JS
+  * TypeScript
+
+List:
+
+* package.json location
+* index.html location
+* src folder location
+* assets folder location
+* public folder location
+* dist/build folders
+
+---
+
+2. DETECT CORRECT VERCEL SETTINGS
+
+Determine the EXACT deployment settings required:
+
+* Framework preset
+* Root directory
+* Build command
+* Output directory
+* Install command (if needed)
+
+Example format:
+
+Framework Preset:
+Root Directory:
+Build Command:
+Output Directory:
+
+---
+
+3. CHECK FOR BUILD ISSUES
+
+Run a full audit for:
+
+* TypeScript errors
+* Framer Motion typing issues
+* Missing imports
+* Broken components
+* Invalid paths
+* Case-sensitive filename issues
+* Missing dependencies
+* Unused environment variables
+* Invalid image/video references
+
+---
+
+4. CHECK ASSET STRUCTURE
+
+Verify:
+
+* all images load correctly
+* video paths are valid
+* no oversized assets breaking deployment
+* assets use relative paths
+* no local PC file paths exist
+
+Example of invalid path:
+C:/Users/...
+
+Ensure all assets use proper relative imports.
+
+---
+
+5. PERFORMANCE AUDIT
+
+Identify:
+
+* heavy videos
+* oversized images
+* unnecessary dependencies
+* render-blocking issues
+
+Recommend optimizations WITHOUT changing website design.
+
+---
+
+6. RESPONSIVENESS AUDIT
+
+Check:
+
+* mobile layout
+* tablet spacing
+* navbar responsiveness
+* workflow section responsiveness
+* card alignment consistency
+
+---
+
+7. DEPLOYMENT TEST
+
+Run the project locally and verify:
+
+* project compiles successfully
+* no runtime errors
+* all sections render correctly
+* animations work properly
+
+---
+
+8. FINAL DEPLOYMENT SUMMARY
+
+At the end, provide a clean deployment summary:
+
+* Exact Vercel settings
+* Any remaining issues
+* Whether project is deployment-ready
+* Recommended final steps before publishing
+
+---
+
+IMPORTANT
+
+Do NOT redesign the website.
+
+Only:
+
+* audit
+* optimize
+* validate
+* fix deployment-breaking issues
+
+Goal:
+Ensure the project is fully production-ready for Vercel deployment.
