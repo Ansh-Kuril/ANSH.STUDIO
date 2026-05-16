@@ -69,7 +69,7 @@ export function CreativeWorkflow() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
-          className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-5 max-w-4xl mx-auto"
+          className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-5 max-w-4xl mx-auto [&>*:last-child]:col-span-2 sm:[&>*:last-child]:col-span-1 [&>*:last-child]:max-w-[50%] [&>*:last-child]:mx-auto [&>*:last-child]:w-full sm:[&>*:last-child]:max-w-none sm:[&>*:last-child]:mx-0"
         >
           {tools.map((tool) => (
             <motion.div

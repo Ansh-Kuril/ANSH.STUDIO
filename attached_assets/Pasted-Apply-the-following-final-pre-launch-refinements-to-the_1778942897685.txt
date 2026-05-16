@@ -1,0 +1,109 @@
+Apply the following final pre-launch refinements to the ANSH STUDIO website.
+
+--------------------------------------------------
+
+1. ADD PREMIUM FAVICON
+
+Create and configure a clean favicon for the website.
+
+STYLE:
+- Minimal
+- Premium
+- Dark-theme compatible
+- Based on:
+  "A"
+  OR
+  "ANSH."
+
+Use:
+- white/light icon on dark background
+- simple geometric style
+- sharp and modern appearance
+
+Ensure favicon appears correctly:
+- browser tab
+- bookmarks
+- mobile browser
+
+--------------------------------------------------
+
+2. CREATE / UPDATE OPEN GRAPH (OG) IMAGE
+
+Create a premium social preview image for link sharing.
+
+Purpose:
+When the website link is shared on:
+- WhatsApp
+- LinkedIn
+- Twitter/X
+- Instagram DMs
+
+the preview should look cinematic and branded.
+
+--------------------------------------------------
+
+OG IMAGE CONTENT:
+
+Display:
+- ANSH STUDIO
+- "Built into your growth."
+
+Optional supporting text:
+"Creative direction, editing & content systems."
+
+--------------------------------------------------
+
+OG IMAGE STYLE:
+
+- Dark cinematic aesthetic
+- Premium typography
+- Subtle gradients
+- Modern editorial feel
+- Minimal clutter
+- High contrast
+- Wide composition
+
+Avoid:
+- generic templates
+- excessive text
+- flashy effects
+
+--------------------------------------------------
+
+3. VERIFY MOBILE RESPONSIVENESS
+
+Perform a full mobile audit and fix any responsiveness issues.
+
+CHECK:
+- Hero section spacing
+- Navbar alignment
+- Workflow grid responsiveness
+- Video scaling
+- Text overflow/cutoff
+- Footer spacing
+- Button alignment
+- Card spacing consistency
+
+Ensure:
+- smooth experience on phones/tablets
+- premium spacing
+- no overlapping elements
+
+--------------------------------------------------
+
+4. FINAL CLEANUP
+
+- Remove unused assets
+- Ensure all links work
+- Verify animations remain smooth
+- Maintain fast loading speed
+- Preserve cinematic dark aesthetic
+
+--------------------------------------------------
+
+GOAL:
+Prepare ANSH STUDIO for final public launch with:
+- polished branding
+- professional link previews
+- premium mobile experience
+- clean production-ready presentation.
